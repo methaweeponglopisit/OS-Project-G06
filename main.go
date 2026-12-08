@@ -476,7 +476,7 @@ func main() {
 	mux.HandleFunc("POST /api/test-orders", auth("admin")(testOrder))
 	mux.Handle("/", http.FileServer(http.Dir("static")))
 
-	addr := ":8081"
+	addr := ":8091"
 	log.Println("mock bank listening on", addr)
 	log.Fatal(http.ListenAndServe(addr, mux))
 }
