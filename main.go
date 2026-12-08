@@ -1,9 +1,10 @@
 // Mock Bank backend (Go + SQLite) ใช้ฐานข้อมูลเดียวกับ Self-Checkout
 //
 // เตรียมโปรเจกต์:
-//   go mod init mockbank
-//   go get modernc.org/sqlite golang.org/x/crypto/bcrypt
-//   วาง main.go, schema.sql, bank_schema.sql ไว้โฟลเดอร์เดียวกัน และวางหน้าเว็บเป็น static/index.html
+//
+//	go mod init mockbank
+//	go get modernc.org/sqlite golang.org/x/crypto/bcrypt
+//	วาง main.go, schema.sql, bank_schema.sql ไว้โฟลเดอร์เดียวกัน และวางหน้าเว็บเป็น static/index.html
 //
 // รัน:   go run .          (ตั้ง DB_PATH ได้ ค่าเริ่มต้น selfcheckout.db)
 // build: GOOS=linux GOARCH=arm64 go build -o mockbank .   (Raspberry Pi 3B+ 64-bit)

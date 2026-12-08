@@ -20,3 +20,5 @@ git push origin Bank   # 5. ส่งขึ้น
 
 go run .
 เปิดเบราว์เซอร์ที่ http://localhost:8091
+
+QR Code: SCPAY1|1|3500|Self-Checkout Pi
